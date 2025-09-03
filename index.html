@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perimeter Calculator</title>
+</head>
+
+<body bgcolor="#cc9ae6">
+    <h1 style="color: darkmagenta; font-family: fantasy;">Perimeter Calculator!</h1>
+    <script>
+        var choice = prompt("Welcome to Perimeter Calculator. \n Please Enter your Choice, \n1. Perimeter of Rectangle \n2. Perimeter of Equilateral Triangle \n3. Perimeter of Circle \n4. Perimeter of Parallelogram");
+
+        if (choice == '1') {
+            var l = prompt('Enter the Length');
+            var b = prompt('Enter the Breadth');
+            var result = 2 * (Number(l) + Number(b));
+            alert('The Perimeter is ' + result);
+        }
+
+        if (choice == '2') {
+            var s = prompt('Enter the Side');
+            var result = 3 * Number(s);
+            alert('The Perimeter is ' + result);
+        }
+
+        if (choice == '3') {
+            var r = prompt('Enter the Radius');
+            var result = 2 * 3.14 * Number(r);
+            alert('The Perimeter is ' + result);
+        }
+
+        if (choice == '4') {
+            var b = prompt('Enter the Base');
+            var s = prompt('Enter the Side');
+            var result = 2 * (Number(b) + Number(s));
+            alert('The Perimeter is ' + result);
+        }
+    </script>
+</body>
+
+</html>
